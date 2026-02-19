@@ -1,0 +1,302 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nitin Dahiya portfolio - frontend developer and problem solver building internship-ready products.">
+  <title>Nitin Dahiya | Portfolio 2.0</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@500;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="preloader" class="preloader" aria-hidden="true">
+    <div class="preloader-card">
+      <div class="preloader-mark" data-person-initials>ND</div>
+      <p class="preloader-label">Loading Portfolio</p>
+      <div class="preloader-bar">
+        <span id="preloader-meter"></span>
+      </div>
+      <p id="preloader-value" class="preloader-value">0%</p>
+    </div>
+  </div>
+
+  <div class="site-noise" aria-hidden="true"></div>
+  <div class="site-grid" aria-hidden="true"></div>
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <aside class="scroll-rail" aria-hidden="true">
+    <span id="scroll-indicator"></span>
+  </aside>
+
+  <aside class="chapter-markers" aria-label="Chapter markers">
+    <a href="#home">00 Home</a>
+    <a href="#about">01 About</a>
+    <a href="#skills">02 Skills</a>
+    <a href="#command-deck">03 Deck</a>
+    <a href="#projects">04 Projects</a>
+    <a href="#journey">05 Journey</a>
+    <a href="#contact">06 Contact</a>
+  </aside>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Go to home section">
+      <span class="brand-mark" data-person-initials>ND</span>
+      <span class="brand-text" data-person-name>Nitin Dahiya</span>
+    </a>
+
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-links" class="nav-links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#command-deck">Deck</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-cta" data-resume-link href="assets/resume/Nitin_Dahiya_Resume.pdf" download>Resume</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section hero">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Internship Portfolio 2026</p>
+        <h1 class="reveal" data-split data-hero-title>Building fast, reliable, and human-centered web experiences.</h1>
+        <p class="hero-summary reveal" data-hero-summary>
+          Computer Science undergraduate focused on frontend engineering, performance, and practical product problem solving.
+        </p>
+
+        <div class="cta-row reveal">
+          <a class="button primary magnetic-action" data-magnetic data-resume-link href="assets/resume/Nitin_Dahiya_Resume.pdf" download>Download Resume</a>
+          <a class="button ghost magnetic-action" data-magnetic href="#projects">View Projects</a>
+          <a class="button ghost magnetic-action" data-magnetic href="#contact">Contact</a>
+        </div>
+
+        <ul class="hero-chips reveal" aria-label="Role highlights">
+          <li>Frontend Systems</li>
+          <li>Performance Driven</li>
+          <li>Recruiter Ready</li>
+        </ul>
+
+        <ul class="quick-stats" id="quick-stats" aria-label="Quick profile metrics"></ul>
+      </div>
+
+      <div class="hero-visual reveal" data-tilt>
+        <div class="avatar-shell">
+          <div class="avatar-ring ring-one"></div>
+          <div class="avatar-ring ring-two"></div>
+          <div class="avatar-core" data-person-initials>ND</div>
+        </div>
+        <div class="hero-meta">
+          <p class="meta-title" data-person-role>Frontend Developer &amp; Problem Solver</p>
+          <p class="meta-sub" data-person-location>Kharar, Punjab, India</p>
+          <p class="meta-audience">Audience: Internship Recruiters</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">About</p>
+        <h2>Engineering with clarity, speed, and practical impact.</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="glass-card reveal" data-tilt>
+          <h3>Who I Am</h3>
+          <p>
+            I am <strong data-person-name>Nitin Dahiya</strong>, a B.Tech CSE student at Chandigarh University (Expected May 2027).
+            I build interfaces that are structured, accessible, and production oriented.
+          </p>
+        </article>
+
+        <article class="glass-card reveal" data-tilt>
+          <h3>How I Work</h3>
+          <p>
+            I convert complex requirements into usable flows, optimize performance early, and keep implementation quality high with clear architecture and reusable patterns.
+          </p>
+        </article>
+
+        <article class="glass-card reveal" data-tilt>
+          <h3>Current Focus</h3>
+          <p>
+            Internship opportunities in frontend and software engineering where I can contribute to product features, performance improvements, and real user outcomes.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Skills Matrix</p>
+        <h2>Core toolkit across code, architecture, and communication.</h2>
+      </div>
+
+      <div class="skills-bento">
+        <article class="bento-card reveal" data-tilt>
+          <p class="bento-label">Programming Languages</p>
+          <h3>C++, Java, Python, C, JavaScript</h3>
+        </article>
+
+        <article class="bento-card reveal" data-tilt>
+          <p class="bento-label">Web Technologies</p>
+          <h3>HTML5, CSS3, JavaScript (ES6+), RESTful APIs</h3>
+        </article>
+
+        <article class="bento-card reveal" data-tilt>
+          <p class="bento-label">Core Competencies</p>
+          <h3>Data Structures, OOP, NLP, Frontend Optimization</h3>
+        </article>
+
+        <article class="bento-card reveal" data-tilt>
+          <p class="bento-label">Tools</p>
+          <h3>Git, Responsive Design, Project Management, Technical Communication</h3>
+        </article>
+      </div>
+    </section>
+
+    <section id="command-deck" class="section command-deck-section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Project Command Deck</p>
+        <h2>A live orbit of project intelligence and quick actions.</h2>
+      </div>
+
+      <div class="deck-layout">
+        <div class="deck-orbit-stage reveal">
+          <div class="deck-orbit-shell">
+            <div class="deck-orbit-ring" aria-hidden="true"></div>
+            <div id="deck-orbit" class="deck-orbit" role="tablist" aria-label="Project command deck"></div>
+          </div>
+        </div>
+
+        <div class="deck-center reveal">
+          <div class="deck-command-core">
+            <p class="deck-command-label">Active Command</p>
+            <p id="deck-active-command" class="deck-command-value">INIT-SMS</p>
+          </div>
+          <p id="deck-active-short" class="deck-command-short">Student Sys</p>
+        </div>
+
+        <article id="deck-panel" class="deck-panel reveal" role="tabpanel" aria-live="polite" aria-label="Selected project details">
+          <p id="deck-type" class="project-type">Resume Project</p>
+          <h3 id="deck-title">Student Management System</h3>
+          <p id="deck-subtitle" class="project-subtitle">Academic Dashboard for Student Records and Performance</p>
+          <ul id="deck-metrics" class="deck-metrics"></ul>
+          <p id="deck-stack" class="deck-stack"></p>
+          <div id="deck-actions" class="deck-actions"></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Featured Projects</p>
+        <h2>Case-study quality builds with measurable outcomes.</h2>
+      </div>
+
+      <div class="carousel-hint reveal">
+        <p>Use mouse wheel or arrow keys to move across featured cards.</p>
+      </div>
+
+      <div id="project-carousel" class="project-carousel" tabindex="0" aria-label="Featured projects carousel"></div>
+
+      <div class="section-head compact reveal">
+        <p class="eyebrow">Additional Work</p>
+        <h2>Resume-backed project highlights</h2>
+      </div>
+
+      <div id="project-grid" class="project-grid"></div>
+    </section>
+
+    <section id="journey" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Education + Leadership</p>
+        <h2>Academic timeline and team contributions.</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline-card reveal" data-tilt>
+          <p class="timeline-time">Expected May 2027</p>
+          <h3>B.Tech in Computer Science Engineering</h3>
+          <p>Chandigarh University, Gharuan</p>
+          <p>CGPA: 7.37 / 10.0</p>
+        </article>
+
+        <article class="timeline-card reveal" data-tilt>
+          <p class="timeline-time">2024 - Present</p>
+          <h3>Technical Team Lead</h3>
+          <p>University Project Group</p>
+          <p>Led a cross-functional team of 5 students and improved bug resolution cycle by 30% through stronger review practices.</p>
+        </article>
+
+        <article class="timeline-card reveal" data-tilt>
+          <p class="timeline-time">2023</p>
+          <h3>Intermediate (CBSE)</h3>
+          <p>Shivaji Vidyapeeth Sr. Sec. School</p>
+          <p>Percentage: 72.2%</p>
+        </article>
+
+        <article class="timeline-card reveal" data-tilt>
+          <p class="timeline-time">2022</p>
+          <h3>Matriculation (CBSE)</h3>
+          <p>Gehlaut Public School</p>
+          <p>Percentage: 97.3%</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="certifications" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Certifications</p>
+        <h2>Continuous learning with practical application focus.</h2>
+      </div>
+
+      <div class="cert-marquee reveal" aria-label="Certification list">
+        <div class="cert-track">
+          <span>AI Foundations: Machine Learning (2024)</span>
+          <span>Technical Writing Professional Certificate</span>
+          <span>Blockchain Basics Certification</span>
+          <span>AI Foundations: Machine Learning (2024)</span>
+          <span>Technical Writing Professional Certificate</span>
+          <span>Blockchain Basics Certification</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Ready to contribute to internship teams shipping real products.</h2>
+      </div>
+
+      <article class="contact-card reveal" data-tilt>
+        <p class="contact-intro">
+          Open to internship opportunities in frontend and software engineering.
+          I respond quickly to role discussions, assignments, and technical interviews.
+        </p>
+
+        <div class="contact-actions">
+          <a class="button primary magnetic-action" data-magnetic data-email-link href="mailto:dahiyanitin047@gmail.com">dahiyanitin047@gmail.com</a>
+          <button id="copy-email" class="button ghost magnetic-action" data-magnetic type="button">Copy Email</button>
+          <a class="button ghost magnetic-action" data-magnetic data-linkedin-link href="https://linkedin.com/in/nitin-dahiya" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+
+        <p id="phone-row" class="contact-phone" hidden></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Copyright <span id="year"></span> <span data-person-name>Nitin Dahiya</span>.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>

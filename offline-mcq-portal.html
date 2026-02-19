@@ -1,0 +1,122 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case study for Nitin Dahiya's Offline MCQ Portal project.">
+  <title>Offline MCQ Portal | Nitin Dahiya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@500;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="project-page">
+  <div class="site-noise" aria-hidden="true"></div>
+  <div class="site-grid" aria-hidden="true"></div>
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html#home" aria-label="Go to portfolio home">
+      <span class="brand-mark" data-person-initials>ND</span>
+      <span class="brand-text" data-person-name>Nitin Dahiya</span>
+    </a>
+
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-links" class="nav-links" aria-label="Case study navigation">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+      <a class="nav-cta" data-resume-link href="../assets/resume/Nitin_Dahiya_Resume.pdf" download>Resume</a>
+    </nav>
+  </header>
+
+  <main class="project-main">
+    <article class="project-hero reveal" data-tilt>
+      <a class="back-link" href="../index.html#projects">Back to Portfolio</a>
+      <p class="project-kicker">Featured Extra | 2025</p>
+      <h1>Offline MCQ Portal</h1>
+      <p>
+        A role-based exam platform with student and admin flows, timed assessments,
+        question management, attempt tracking, and offline-first persistence.
+      </p>
+
+      <div class="project-links">
+        <a class="button primary magnetic-action" data-magnetic href="../OES-Firestore-App/exam_system_firestore.html" target="_blank" rel="noreferrer">Open Live Project</a>
+        <a class="button ghost magnetic-action" data-magnetic href="../index.html#projects">View Other Projects</a>
+      </div>
+    </article>
+
+    <section class="detail-grid">
+      <article class="detail-card reveal" data-tilt>
+        <h2>Problem</h2>
+        <p>
+          Most lightweight exam tools either lack role separation or depend on backend setup.
+          The challenge was to create a complete portal that can run reliably even without server deployment.
+        </p>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Approach</h2>
+        <p>
+          I designed a single-page architecture with localStorage-backed data models,
+          explicit role-based view control, and reusable state helpers for exams and question banks.
+        </p>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Core Features</h2>
+        <ul>
+          <li>Student registration and login flows.</li>
+          <li>Admin login and subject publishing controls.</li>
+          <li>Question create, edit, update, and delete lifecycle.</li>
+          <li>Timed exam with progress indicator and auto-submit.</li>
+          <li>Result breakdown with attempt persistence and review.</li>
+        </ul>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Impact</h2>
+        <ul>
+          <li>Delivered full assessment workflow without backend dependencies.</li>
+          <li>Improved reliability by persisting session and attempts locally.</li>
+          <li>Enabled quick demo and testing loops for admin and student journeys.</li>
+        </ul>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Tech Stack</h2>
+        <p>HTML, CSS, JavaScript, localStorage, role-based UI state management, timer logic.</p>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Key Learnings</h2>
+        <ul>
+          <li>Role-driven UI architecture prevents cross-flow complexity.</li>
+          <li>Clear data contracts make local persistence easier to maintain.</li>
+          <li>Timer behavior and result locking need defensive edge-case handling.</li>
+        </ul>
+      </article>
+    </section>
+
+    <aside class="callout-banner reveal">
+      <h3>Internship Relevance</h3>
+      <p>
+        This project highlights frontend system design, state orchestration, and product-level thinking
+        across authentication, data handling, and user interaction flows.
+      </p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>Copyright <span id="year"></span> <span data-person-name>Nitin Dahiya</span>.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="../script.js"></script>
+</body>
+</html>

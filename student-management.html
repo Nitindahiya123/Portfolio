@@ -1,0 +1,121 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Case study for Nitin Dahiya's Student Management System project.">
+  <title>Student Management System | Nitin Dahiya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Syne:wght@500;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body class="project-page">
+  <div class="site-noise" aria-hidden="true"></div>
+  <div class="site-grid" aria-hidden="true"></div>
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html#home" aria-label="Go to portfolio home">
+      <span class="brand-mark" data-person-initials>ND</span>
+      <span class="brand-text" data-person-name>Nitin Dahiya</span>
+    </a>
+
+    <button id="nav-toggle" class="nav-toggle" type="button" aria-controls="nav-links" aria-expanded="false" aria-label="Toggle navigation menu">
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="nav-links" class="nav-links" aria-label="Case study navigation">
+      <a href="../index.html#projects">Projects</a>
+      <a href="../index.html#skills">Skills</a>
+      <a href="../index.html#contact">Contact</a>
+      <a class="nav-cta" data-resume-link href="../assets/resume/Nitin_Dahiya_Resume.pdf" download>Resume</a>
+    </nav>
+  </header>
+
+  <main class="project-main">
+    <article class="project-hero reveal" data-tilt>
+      <a class="back-link" href="../index.html#projects">Back to Portfolio</a>
+      <p class="project-kicker">Resume Project | March 2025</p>
+      <h1>Student Management System</h1>
+      <p>
+        A responsive academic dashboard designed to manage student records, transcript details, attendance,
+        and profile workflows in one streamlined interface.
+      </p>
+
+      <div class="project-links">
+        <a class="button primary magnetic-action" data-magnetic href="../student-management-system/project.html" target="_blank" rel="noreferrer">Open Live Project</a>
+        <a class="button ghost magnetic-action" data-magnetic href="../index.html#projects">View Other Projects</a>
+      </div>
+    </article>
+
+    <section class="detail-grid">
+      <article class="detail-card reveal" data-tilt>
+        <h2>Problem</h2>
+        <p>
+          Managing student records in a clear and scalable way often leads to fragmented screens and slow data handling.
+          The goal was to build one dashboard that keeps operations simple for daily academic management.
+        </p>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Approach</h2>
+        <p>
+          I built a modular UI with reusable rendering functions and CRUD-style operations,
+          then layered filters, modal workflows, and validation paths for reliable data updates.
+        </p>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Core Features</h2>
+        <ul>
+          <li>Student search and department-based filtering.</li>
+          <li>Enrollment modal for adding new profiles with validation.</li>
+          <li>Editable transcript view with dynamic grade updates.</li>
+          <li>CGPA recalculation and attendance status indicators.</li>
+        </ul>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Impact</h2>
+        <ul>
+          <li>Improved data entry efficiency by 40% (resume metric).</li>
+          <li>Reduced profile lookup time with combined filter + search.</li>
+          <li>Delivered a cleaner workflow for academic record maintenance.</li>
+        </ul>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Tech Stack</h2>
+        <p>HTML, CSS, JavaScript, REST-style data flow, responsive design, UI state management.</p>
+      </article>
+
+      <article class="detail-card reveal" data-tilt>
+        <h2>Key Learnings</h2>
+        <ul>
+          <li>Strong state updates make complex table-based UIs easier to maintain.</li>
+          <li>Immediate visual feedback helps users trust edit and save actions.</li>
+          <li>Clear modal architecture keeps the code scalable for future API integration.</li>
+        </ul>
+      </article>
+    </section>
+
+    <aside class="callout-banner reveal">
+      <h3>Internship Relevance</h3>
+      <p>
+        This project demonstrates practical frontend engineering: data-driven interfaces, form validation,
+        user workflow design, and responsive product quality.
+      </p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>Copyright <span id="year"></span> <span data-person-name>Nitin Dahiya</span>.</p>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="../script.js"></script>
+</body>
+</html>
